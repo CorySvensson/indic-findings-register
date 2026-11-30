@@ -1,5 +1,13 @@
 # Corrections
 
+## 2026-12-01: R002, R004 and R007 republished in corrected form
+
+Each corrected entry was checked again in full by a reviewer without access to our notes (every line reference,
+quotation and translation), and every finding was checked against the source before the text was changed. What
+changed is listed below under the withdrawal note for each entry; the corrected entries also attribute every decode
+to the person who wrote it, give dates from Sanderson's surveys, and narrow claims to what was read. R001 remains
+withdrawn.
+
 ## 2026-12-01: entries R001, R002, R004 and R007 withdrawn
 
 These four entries were published on 2026-11-30. A full re-check afterwards (every line reference and page reopened,

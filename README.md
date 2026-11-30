@@ -34,9 +34,15 @@ Claims that failed their tests stay in the register, marked as such. That is par
 
 ## Entries
 
-No entries are published at present. Entries R001, R002, R004 and R007, published on 2026-11-30, were withdrawn on
-2026-12-01 after a re-check found errors; see [CORRECTIONS.md](CORRECTIONS.md). Corrected versions will be added back
-only after every check on them is closed.
+| id | claim | status |
+|---|---|---|
+| [R002](entries/R002-one-seed-many-spellings.md) | One seed, many spellings: hrīṃ in nine code-word sets, with who decoded each | text-stated |
+| [R004](entries/R004-lineage-held-keys.md) | Lineage-held keys: the commentators' own statements | text-stated |
+| [R007](entries/R007-hmryum-mahesa.md) | hmryūṃ as Maheśa's mantra (two Āgamas) | text-stated |
+
+R002, R004 and R007 were withdrawn on 2026-12-01 and are republished in corrected form after a full re-check (see
+[CORRECTIONS.md](CORRECTIONS.md)). R001 stays withdrawn until its prior-work check is complete. Review by specialists
+is invited: corrections will be made openly and credited.
 
 Entry numbers are kept: a withdrawn entry returns under its own number.
 
