@@ -6,6 +6,18 @@
 
 **Status: being assembled.** Entries are added only after they have been checked as described below. Each release of the register is archived with a DOI, so every entry carries a public date.
 
+## Why we work from the Sanskrit, not from translations
+
+Translations are valuable: they let people understand what a text says at face value. But much of what these texts carry lives in the Sanskrit itself, and a translation cannot keep it. Some examples from the entries:
+
+- **Code words.** A verse of the Tantrābhidhāna reads, in translation, "standing on blood, sky-mouthed, adorned by Dhūmrabhairavī, joined with nāda and bindu". In Sanskrit each phrase names a letter, and together they spell the seed syllable *hrīṃ*. The translation is accurate and the mantra is gone.
+- **Letter order.** The Lakṣmītantra (23.22) places "the other two" letters on the cheeks. Only the order of the Sanskrit alphabet tells you these are ḷ and ḹ.
+- **Numbers written as words.** In the kaṭapayādi and bhūtasaṃkhyā systems a word is also a number, and Āryabhaṭa writes 4,320,000 as the syllables *khyughṛ*. Translated, the number disappears.
+- **Rules of the language.** Codes such as "the end of X" (the letter after X) depend on the alphabet's fixed order. Sandhi, the sound changes that join words, can carry a syllable across a word boundary. Metre fixes the length of every syllable.
+- **Double meanings.** Many verses are built to be read two ways at once (śleṣa). A translator has to choose one.
+
+This is also why careful digital transcriptions matter. One wrong letter changes a decoded syllable, and a reader can easily see the letter they expect rather than the one printed. Our editions are transcribed twice, independently, from the printed page, with every difference settled from the scan: see [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions).
+
 ## What an entry contains
 
 | Field | What it holds |
