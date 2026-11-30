@@ -23,7 +23,7 @@ This is also why careful digital transcriptions matter. One wrong letter changes
 | Field | What it holds |
 |---|---|
 | Claim | one plain sentence |
-| Status | **tested** (a test with a control was run and passed), **text-stated** (the text says it explicitly), **preliminary** (a first result, with the open check named), or **open question** |
+| Status | **tested** (a test with a control was run and passed), **text-stated** (the text says it explicitly), or **open question**. An entry with any open check is not published |
 | Evidence | the texts, editions and verse or line references, with the original Sanskrit and a translation |
 | Test | what was measured, the control it was compared with, and the result, including results that failed |
 | Prior work | who noticed it before, with full references; credit comes first |
@@ -34,14 +34,11 @@ Claims that failed their tests stay in the register, marked as such. That is par
 
 ## Entries
 
-| id | claim | status |
-|---|---|---|
-| [R001](entries/R001-homophonic-code-shared-key.md) | The letter codes of mantra extraction form a homophonic code with one widely shared key | preliminary |
-| [R002](entries/R002-one-seed-many-spellings.md) | One seed, many spellings, each decoded by the text itself | text-stated |
-| [R004](entries/R004-lineage-held-keys.md) | Lineage-held keys: the commentators' own statements | text-stated |
-| [R007](entries/R007-hmryum-mahesa.md) | hmryūṃ as Maheśa's mantra (two Āgamas) | text-stated |
+No entries are published at present. Entries R001, R002, R004 and R007, published on 2026-11-30, were withdrawn on
+2026-12-01 after a re-check found errors; see [CORRECTIONS.md](CORRECTIONS.md). Corrected versions will be added back
+only after every check on them is closed.
 
-Numbers missing from the list (R003, R005, R006) belong to entries still being checked; they will be added when they pass.
+Entry numbers are kept: a withdrawn entry returns under its own number.
 
 ## Related
 
