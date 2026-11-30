@@ -32,6 +32,17 @@ This is also why careful digital transcriptions matter. One wrong letter changes
 
 Claims that failed their tests stay in the register, marked as such. That is part of the evidence too.
 
+## Entries
+
+| id | claim | status |
+|---|---|---|
+| [R001](entries/R001-homophonic-code-shared-key.md) | The letter codes of mantra extraction form a homophonic code with one widely shared key | preliminary |
+| [R002](entries/R002-one-seed-many-spellings.md) | One seed, many spellings, each decoded by the text itself | text-stated |
+| [R004](entries/R004-lineage-held-keys.md) | Lineage-held keys: the commentators' own statements | text-stated |
+| [R007](entries/R007-hmryum-mahesa.md) | hmryūṃ as Maheśa's mantra (two Āgamas) | text-stated |
+
+Numbers missing from the list (R003, R005, R006) belong to entries still being checked; they will be added when they pass.
+
 ## Related
 
 - [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions): Sanskrit texts transcribed letter by letter from public-domain prints, free under CC BY 4.0. The texts the findings rest on.
