@@ -27,6 +27,7 @@ Claims that failed their tests stay in the register, marked as such. That is par
 
 ## How to help
 
+- **Discuss.** Questions, ideas and offers of help are welcome in [Discussions](https://github.com/CorySvensson/indic-findings-register/discussions).
 - **Challenge an entry.** If a claim is wrong, overstated, or already published by someone else, open an issue with the reference. Corrections are credited.
 - **Add prior work.** Point us to earlier scholarship on any entry.
 - **Bring expertise.** Sanskritists, Indologists, historians of mathematics and of cryptography, and people from living traditions are all very welcome.
