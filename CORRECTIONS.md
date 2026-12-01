@@ -5,7 +5,7 @@
 A second reviewer, again without access to our notes, re-opened about 45 line references and quotations, and a third
 checked the corrections. Changed:
 R002, two line references off by one (row 4: L7711-7713; row 8: L3367-3370), the coded verse of row 5 identified
-(Tantrāloka 30.31ab), verse lines added for rows 3, 4 and 6, and a note that the 1959 gloss in row 9 names the result only; R004, the Ojarāja sentence translated more exactly (pāṭhavyatyaya: transposed reading), the
+(Tantrāloka 30.31ab; its icchā is the source of the visarga in Jayaratha's hrīṃḥ), verse lines added for rows 3, 4 and 6, and a note that the 1959 gloss in row 9 names the result only; R004, the Ojarāja sentence translated more exactly (pāṭhavyatyaya: transposed reading), the
 e-text's "bījayo" shown as printed, the list called a selection (Rāghavabhaṭṭa uses the phrase "sāmpradāyikaḥ pakṣaḥ"
 at least ten times), and the test described in plain words; R007, the Acintyaviśvasādākhya's own navātman verse quoted
 in full, with its doubled "nādaṃ" and what follows from it. All three entries now end with a list of the printed
