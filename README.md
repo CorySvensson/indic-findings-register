@@ -40,7 +40,7 @@ Claims that failed their tests stay in the register, marked as such. That is par
 | [R004](entries/R004-lineage-held-keys.md) | Lineage-held keys: the commentators' own statements | text-stated |
 | [R007](entries/R007-hmryum-mahesa.md) | hmryūṃ as Maheśa's mantra (two Āgamas) | text-stated |
 
-R002, R004 and R007 were withdrawn on 2026-12-01 and are republished in corrected form after a full re-check (see
+R002, R004 and R007 were withdrawn on 2026-11-30 and are republished in corrected form after a full re-check (see
 [CORRECTIONS.md](CORRECTIONS.md)). R001 stays withdrawn until its prior-work check is complete. Review by specialists
 is invited: corrections will be made openly and credited.
 
