@@ -11,7 +11,7 @@
 Translations are valuable: they let people understand what a text says at face value. But much of what these texts carry lives in the Sanskrit itself, and a translation cannot keep it. Some examples:
 
 - **Code words.** A verse of the Tantrābhidhāna reads, in translation, "standing on blood, sky-mouthed, adorned by Dhūmrabhairavī, joined with nāda and bindu". In Sanskrit each phrase names a letter, and together they spell the seed syllable *hrīṃ*. The translation is accurate and, without the Sanskrit, the mantra is gone (entry R002, row 1).
-- **Letter order.** The Lakṣmītantra (23.22) places "the other two" letters on the cheeks. Only the order of the Sanskrit alphabet tells you these are ḷ and ḹ, as the 1959 editor's gloss says (anyau ḷ ḹ varṇau).
+- **Letter order.** The Lakṣmītantra (23.22) places "the other two" letters on the cheeks. Only the order of the Sanskrit alphabet tells you these are ḷ and ḹ, as the 1959 editor's gloss says (anyau ḷ ḹ varṇāvityarthaḥ).
 - **Numbers written as words.** In the kaṭapayādi system the consonants of a word stand for digits, and in bhūtasaṃkhyā a word stands for a number by what it names ("fire" for 3, "Veda" for 4). Translated, the words remain and the number disappears.
 - **Rules of the language.** Codes such as "the end of X" (the letter after X) depend on the alphabet's fixed order. Sandhi, the sound changes that join words, can carry a syllable across a word boundary. Metre fixes which syllables must be long or short in certain positions of the line.
 - **Double meanings.** Many verses are built to be read two ways at once (śleṣa). A translator has to choose one.
