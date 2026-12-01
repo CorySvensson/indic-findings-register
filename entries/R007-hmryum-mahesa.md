@@ -43,9 +43,25 @@
   Śākinī L656-657 and L806, lmryūṃ Lākinī L799-801) and hmryūṃ for Hākinī at L1201, though not uniformly (Hākinī also
   gets hsryūṃ, L658, and hsphreṃ, L808). So hmryūṃ is a known syllable. What we did not find in
   print or online is hmryūṃ as the mantra of Maheśa, or a decode of this recipe. The Dīptāgama builds Maheśa's mantra
-  differently: "kūṭaṃ bhāntasamāyuktaṃ māyānalasamanvitam ... maheśasya tu bījakam" (paṭala 1, vv. 20cd-21ab, IFP edition
-  Tome I, 2004) = kṣa + ma + ī + ra = kṣmrīṃ; the IFP editors' French summary of chapter 1 (Tome I, 2004) already lists the letters of
+  differently: "kūṭaṃ bhāntasamāyuktaṃ māyānalasamanvitam ... maheśasya tu bījakam" (paṭala 1, vv. 20cd-21ab, Barazer-Billoret, Dagens and
+  Lefèvre, Tome I, 2004) = kṣa + ma + ī + ra = kṣmrīṃ; the IFP editors' French summary of chapter 1 (Tome I, 2004) already lists the letters of
   that seed. The Āgamas therefore differ on Maheśa's seed.
 - **Dating.** The Acintyaviśvasādākhya and the Kāraṇa are among the South-Indian Saiddhāntika scriptures that were
   created, redacted or compiled after the twelfth century (Sanderson, "The Śaiva Literature", 2014, pp. 85, 89; he spells the title Cintyaviśvasādākhya).
 - **First recorded.** 2026-11-29 (second witness 2026-11-30).
+
+## Sources
+
+Line numbers ("L") are those of the e-text named, counted from its first line; verse and chapter numbers are the edition's. The e-texts reproduce the editions or transcripts listed, which are the authority.
+
+- Acintyaviśvasādākhya (unedited): IFP/EFEO transcripts T0007A and T0007B, Pondicherry (the images of T0007A read directly). Muktabodha Indological Research Institute e-text M00272.
+- Sakalāgamasaṃgraha (an anthology including the Kāraṇāgama's mantroddhāra chapter): IFP/EFEO transcript T0556, Pondicherry (images read directly).
+- Ṣaṭsāhasra-Kālottara: IFP/EFEO transcript T0767, Pondicherry. Muktabodha Indological Research Institute e-text M00249.
+- Tantrābhidhāna (Tantrik Texts I), ed. Pañcānana Bhaṭṭācārya Tarkasāṃkhyavedāntatīrtha, general editor Arthur Avalon; London: Luzac, 1913. Muktabodha Indological Research Institute e-text M00366.
+- Paraśurāmakalpasūtra, ed. A. Mahadeva Sastri, Gaekwad's Oriental Series 22; Baroda: Central Library, 1923. GRETIL e-text (input by Claudia Weber).
+- Ṣaḍāmnāyapūjāvidhi: NGMCP reel A 248/40 (manuscript 5/1932). Muktabodha Indological Research Institute e-text M00556.
+- Dīptāgama, ed. Marie-Luce Barazer-Billoret, Bruno Dagens and Vincent Lefèvre, Tome I. Pondicherry: Institut Français de Pondichéry, 2004 (Collection Indologie 81.1).
+
+Secondary literature:
+
+- Alexis Sanderson, "The Śaiva Literature", *Journal of Indological Studies* 24-25 (2012-2013, published 2014), pp. 1-113.

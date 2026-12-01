@@ -41,3 +41,22 @@ works are independent of it. Spelling 5 differs from the rest in adding visarga.
 
 (The Tantrābhidhāna's *Mantrārthābhidhāna*, L7391-7396, gives the MEANING of each letter of śrīṃ, not a code: "śa
 means Mahālakṣmī, ra wealth, ī contentment; nāda is supreme, bindu removes sorrow".)
+
+## Sources
+
+Line numbers ("L") are those of the e-text named, counted from its first line; verse and chapter numbers are the edition's. The e-texts reproduce the editions or transcripts listed, which are the authority.
+
+- Tantrābhidhāna (Tantrik Texts I), ed. Pañcānana Bhaṭṭācārya Tarkasāṃkhyavedāntatīrtha, general editor Arthur Avalon; London: Luzac, 1913. Muktabodha Indological Research Institute e-text M00366.
+- Lakṣmītantra, edited with a Sanskrit gloss by Paṇḍita Kṛṣṇamācārya; Adyar Library and Research Centre, 1959. Muktabodha Indological Research Institute e-text M00206.
+- Tantrāloka of Abhinavagupta with the commentary (viveka) of Jayaratha, Kashmir Series of Texts and Studies. Muktabodha Indological Research Institute e-text M00093 (chapters 15-38, from S. Malaviya's typesetting of the KSTS volumes).
+- Tripurāsārasamuccaya of Nāgabhaṭṭa with the commentary of Govindācārya; Calcutta: Jīvānanda Vidyāsāgara Bhaṭṭācārya, 19th century (scan: archive.org in.ernet.dli.2015.345058). Muktabodha Indological Research Institute e-text M00669.
+- Kuladīpikā (uttaraṣaṭka) and related texts, a manuscript compilation: IFP/EFEO transcript T01046, Pondicherry. Muktabodha Indological Research Institute e-text M0230.
+- Gandharvatantra, ed. Ram Chandra Kak and Harabhatta Shastri from a manuscript in the collection of Maharaja Harisingh; Srinagar, 1934. Muktabodha Indological Research Institute e-text M00646.
+- Śrītattvacintāmaṇi of Pūrṇānanda, chapters 6-10, with the commentary of Bhuvanmohan Sāṃkhyatīrtha and notes by Chintamani Bhattacharya; Calcutta, 1936. Muktabodha Indological Research Institute e-text M00086.
+- Ṭīkā on the 290-syllable mālāmantra of the Jayadrathayāmala, in a manuscript compilation: NGMCP reel B 173/22. Muktabodha Indological Research Institute e-text M00204.
+
+Secondary literature:
+
+- André Padoux, *Tantric Mantras: Studies on Mantraśāstra*. London and New York: Routledge, 2011.
+- A. Kovalevskaya (Kavaleuskaya), "Extraction of Mantras", *Etnografia* 2020 no. 4 (10), pp. 59-79.
+- Arthur Avalon (John Woodroffe), introduction to Tantrābhidhāna, Tantrik Texts I (1913).

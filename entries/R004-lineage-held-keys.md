@@ -42,3 +42,25 @@ Notes: dates from Sanderson, "The Śaiva Literature" (2014), pp. 72, 83 (Jayarat
 Banaras; Bhāskararāya AD 1690-1785); Goudriaan and Gupta, *Hindu Tantric and Śākta Literature* (1981), p. 65
 (Manoramā 1603-04). Aghoraśiva active in Cidambaram around the middle of the twelfth century, author of commentaries on the Dviśatika
 recension of the Kālottara (Sanderson 2014: 16). The Saṃpradāyadīpikā and the Jayadrathayāmala ṭīkā are undated.
+
+## Sources
+
+Line numbers ("L") are those of the e-text named, counted from its first line; verse and chapter numbers are the edition's. The e-texts reproduce the editions or transcripts listed, which are the authority.
+
+- Śāradātilaka of Lakṣmaṇadeśika with the Padārthādarśa of Rāghavabhaṭṭa, ed. Arthur Avalon (John Woodroffe). Muktabodha Indological Research Institute e-text M00077 (from S. Malaviya's typesetting).
+- Nityāṣoḍaśikārṇava with Bhāskararāya's Setubandha, ed. K. V. Abhyaṅkara, Ānandāśrama Sanskrit Series 56, 1946. Muktabodha Indological Research Institute e-text M00052.
+- Tripurāsārasamuccaya of Nāgabhaṭṭa with the commentary of Govindācārya; Calcutta: Jīvānanda Vidyāsāgara Bhaṭṭācārya, 19th century (scan: archive.org in.ernet.dli.2015.345058). Muktabodha Indological Research Institute e-text M00669.
+- Kuladīpikā (uttaraṣaṭka) and related texts, a manuscript compilation: IFP/EFEO transcript T01046, Pondicherry. Muktabodha Indological Research Institute e-text M0230.
+- Tantrāloka of Abhinavagupta with the commentary (viveka) of Jayaratha, Kashmir Series of Texts and Studies. Muktabodha Indological Research Institute e-text M00093 (chapters 15-38, from S. Malaviya's typesetting of the KSTS volumes).
+- Dviśatikālottara with the commentary of Aghoraśiva: IFP/EFEO transcript 176, Pondicherry. Muktabodha Indological Research Institute e-text M00200.
+- Śabdārthacintāmaṇi: manuscript 1480k, Raghunath Temple library, Jammu. Muktabodha Indological Research Institute e-text M00645.
+- Ṭīkā on the 290-syllable mālāmantra of the Jayadrathayāmala, in a manuscript compilation: NGMCP reel B 173/22. Muktabodha Indological Research Institute e-text M00204.
+- Tantrarāja with Subhagānandanātha's Manoramā, ed. Lakṣmaṇa Śāstrī, Tantrik Texts (general editor John Woodroffe). Muktabodha Indological Research Institute e-text M00122.
+- Śrīvidyārṇavatantra, ed. Ram Chandra Kak and Harabhatta Shastri. Muktabodha Indological Research Institute e-text M00217.
+
+Secondary literature:
+
+- André Padoux, *Tantric Mantras: Studies on Mantraśāstra*. London and New York: Routledge, 2011.
+- A. Kovalevskaya (Kavaleuskaya), "Extraction of Mantras", *Etnografia* 2020 no. 4 (10), pp. 59-79.
+- Alexis Sanderson, "The Śaiva Literature", *Journal of Indological Studies* 24-25 (2012-2013, published 2014), pp. 1-113.
+- Teun Goudriaan and Sanjukta Gupta, *Hindu Tantric and Śākta Literature*. Wiesbaden: Harrassowitz, 1981.
