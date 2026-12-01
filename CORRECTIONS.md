@@ -1,11 +1,21 @@
 # Corrections
 
+## 2026-11-30 (evening): second independent review of R002, R004 and R007
+
+A second reviewer, again without access to our notes, re-opened about 45 line references and quotations. Changed:
+R002, two line references off by one (row 4: L7711-7713; row 8: L3367-3370), and a note that the 1959 gloss in row 9
+names the result only; R004, the Ojarāja sentence translated more exactly (pāṭhavyatyaya: transposed reading), the
+e-text's "bījayo" shown as printed, the list called a selection (Rāghavabhaṭṭa uses the phrase "sāmpradāyikaḥ pakṣaḥ"
+at least ten times), and the test described in plain words; R007, the Acintyaviśvasādākhya's own navātman verse quoted
+in full, with its doubled "nādaṃ" and what follows from it. All three entries now end with a list of the printed
+editions and transcripts behind the e-texts cited.
+
 ## 2026-11-30: R002, R004 and R007 republished in corrected form
 
 Each corrected entry was checked again in full by a reviewer without access to our notes (every line reference,
 quotation and translation), and every finding was checked against the source before the text was changed. What
 changed is listed below under the withdrawal note for each entry; the corrected entries also attribute every decode
-to the person who wrote it, give dates from Sanderson's surveys, and narrow claims to what was read. R001 remains
+to the person who wrote it, give dates from Sanderson's surveys and other standard references cited in each entry, and narrow claims to what was read. R001 remains
 withdrawn.
 
 ## 2026-11-30: entries R001, R002, R004 and R007 withdrawn
@@ -16,7 +26,8 @@ Sanderson's surveys) found errors in all four. They are withdrawn until correcte
 Each corrected version will list what changed.
 
 - **R001** (the letter-code dictionaries share one key). The headline was wrong as worded. The "twelve dictionaries
-  that agree at 0.8 or more" were a chain of pairs, not a group in which every pair agrees; the weakest pair inside it
+  that agree at 0.8 or more" (agreement: the share of the code words two dictionaries have in common that they assign
+  to the same letter) were a chain of pairs, not a group in which every pair agrees; the weakest pair inside it
   agreed at 0.16. One of the twelve was not a dictionary but the index of a whole printed volume, which pools the
   others. The "second key family" (the Devīrahasya list and Dakṣiṇāmūrti's Uddhārakośa) is one work in two copies.
   The status was "preliminary", and a preliminary entry should not have been published.

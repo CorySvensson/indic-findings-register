@@ -31,12 +31,15 @@
   the recipe of the navātman with the same code words: "nādaṃ nādādimaṃ kūṭaṃ kālārṇaṃ pārthivānvitam | vāruṇaṃ
   vahnisaṃyuktaṃ marut ṣaṣṭhasvarānvitam | svarānte bindunādāḍhyaṃ navārṇātmā ...". Read with the values above (nāda ha,
   nādādima sa, kūṭa kṣa, kāla ma, pārthiva la, vāruṇa va, vahni ra, marut ya, sixth vowel ū) it gives
-  exactly nine letters, the number the verse itself states ("navārṇātmā", nine-lettered): hsakṣmlvryūṃ. The count shows that each code word stands for one letter; together with the navātman's standard
-  form (hsakṣmlvryūṃ) it fixes every value used for Maheśa's mantra. The same navātman verse, with "kālārṇaṃ", stands in
+  exactly nine letters, the number the verse itself states ("navārṇātmā", nine-lettered): hsakṣmlvryūṃ. The count is consistent with each code word standing for one letter, and with the navātman's
+  standard form (hsakṣmlvryūṃ), which gives every value used for Maheśa's mantra. The same navātman verse, with "kālārṇaṃ", stands in
   the Ṣaṭsāhasra-Kālottara, vv. 1414-1415 (Muktabodha M00249 L4627-4630). The Acintyaviśvasādākhya's own navātman verse
-  (5.29-30, M00272 L419-423) agrees on nāda = ha, vahni = ra, marut = ya and the sixth vowel, but names ma differently
-  ("bhayamadhyā"), so kāla = ma is fixed by the Kāraṇa and Kālottara versions, not by the Acintya's own.
-- **Context and prior work.** The seed shape "consonant(s) + mryūṃ" is well attested: the *Varṇabījakośa*, a glossary printed in
+  (5.29-30, M00272 L419-423) reads "nādaṃ nādādimaṃ nādaṃ śāntāmakuṭasaṃyutam | bhayamadhyā para hayamadhyākṣarānvitam":
+  "nādaṃ" stands twice, the second time where the Kāraṇa and Kālottara have "kūṭaṃ" (probably a copying error), and ma
+  is named differently ("bhayamadhyā"). It agrees with them on vahni = ra, marut = ya and the sixth vowel. So nāda = ha
+  and kāla = ma rest on the Kāraṇa and Kālottara versions and the standard form of the navātman, not on the Acintya's
+  own verse.
+- **Context and prior work.** The seed shape "consonant(s) + mryūṃ" is well attested: the *Varṇabījakoṣa* (so the e-text, L7955), a glossary printed in
   the Tantrābhidhāna volume (Tantrik Texts I, 1913), gives kṣmryūṃ as Tumburu's seed (Muktabodha M00366 L10216-10217); the Paraśurāmakalpasūtra 3.20 uses jhmryūṃ (GRETIL
   e-text); and a Nepalese Kaula ritual manual, the Ṣaḍāmnāyapūjāvidhi (NGMCP A 248/40, Muktabodha M00556), gives several
   cakra goddesses seeds of the shape consonant(s) + mryūṃ (ḍmryūṃ Ḍākinī L648, kṣmryūṃ Kākinī L656, smryūṃ or śmryūṃ

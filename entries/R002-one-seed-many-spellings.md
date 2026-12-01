@@ -2,7 +2,7 @@
 
 - **Claim.** The seed syllable hrīṃ is written in code with at least nine different sets of code words across six
   works. Each spelling is listed with the line where the code stands and with who decoded it and when. The code words are
-  the works' own; most of the decodes we can check were written by modern editors (1934-1959) or by commentaries known only in 19th- and
+  the works' own; most of the decodes we can check were written by modern editors (1934-1959) or by commentaries known to us only from 19th- and
   20th-century prints, and one by Jayaratha (c. 1250).
 - **Status.** Text-stated for the code; each decode is quoted from its source, with its author and date as far as known.
 - **Why it matters.** The table shows directly that the code-word key is not fixed: the same letter is called by
@@ -21,12 +21,12 @@
 | 1 | Tantrābhidhāna, *Bījābhidhāna* (a seed lexicon; Tantrik Texts I, 1913), M00366 L7249-7250 | vyomavaktra ("sky-mouthed") | kṣatajastha ("standing on blood") | dhūmrabhairavī | nāda-bindu | the lexicon itself: the next verse gives the seed's names (māyā, lajjā, bhuvaneśvarī ...), L7252-7256 |
 | 2 | Lakṣmītantra 25.36-37, M00206 L5777-5779 | paramātmā | kālavahni ("the fire of time") | māyā | trailokyaiśvaryada ("giver of lordship of the three worlds") | the editor's gloss (ṭippaṇī) of the Adyar edition, Paṇḍita Kṛṣṇamācārya, 1959, L5795 |
 | 3 | Lakṣmītantra ch. 32, M00206 | paramātmā | aśeṣabhuvanādhāra ("support of all worlds") | viṣṇu | vyāpin ("pervader") | the same 1959 gloss, L7399-7401 |
-| 4 | Lakṣmītantra ch. 33 (the five limb seeds hrāṃ ... hrauṃ, of which hrīṃ is one) | prāṇa | anala ("fire") | pañcabindu | vyāpin | the same 1959 gloss, L7710-7712 |
+| 4 | Lakṣmītantra ch. 33 (the five limb seeds hrāṃ ... hrauṃ, of which hrīṃ is one) | prāṇa | anala ("fire") | pañcabindu | vyāpin | the same 1959 gloss, L7711-7713 |
 | 5 | Tantrāloka 30, M00093 | prāṇa | daṇḍa ("staff") | guhyaśakti | (with icchā = visarga: "evaṃ hrīṃḥ") | Jayaratha's commentary (c. 1250), L25162-25163; his result is hrīṃḥ (no code word for ṃ; he adds visarga) |
-| 6 | Tripurāsārasamuccaya (Nāgabhaṭṭa, before c. 1250), M00669 | akula | "the sixth letter counted backwards" (from sa: sa ṣa śa va la ra) | (śiva's) pūrva | indukhaṇḍa ("moon-sliver") | Govindācārya's commentary (undated; printed Calcutta, 19th c.), L1588; the print calls it *Saṃpradāyadīpikā* in its opening (L54) and *Padārthādarśa* in its colophons (e.g. L892). Nearly the same gloss, largely in the same words, stands in a closely related commentary also titled *Saṃpradāyadīpikā* (manuscript compilation M0230, L2783); so not an independent decode |
+| 6 | Tripurāsārasamuccaya (Nāgabhaṭṭa, before c. 1250), M00669 | akula | "the sixth letter counted backwards" (from sa: sa ṣa śa va la ra) | (śiva's) pūrva | indukhaṇḍa ("moon-sliver") | Govindācārya's commentary (undated; printed Calcutta, 19th c.; his authorship: title page L27, colophons e.g. L2207), L1588; the print calls it *Saṃpradāyadīpikā* in its opening (L54) and *Padārthādarśa* in its colophons (e.g. L892). Nearly the same gloss, largely in the same words, stands in a closely related commentary also titled *Saṃpradāyadīpikā* (manuscript compilation M0230, L2783); so not an independent decode |
 | 7 | Gandharvatantra 32-33, M00646 L1154-1157 | vyoma ("sky") | anala ("fire") | caturthasvara ("the fourth vowel") | ardhendu-bindu | a bracketed note in the 1934 Srinagar edition, L1154, probably editorial; it names the result only |
-| 8 | Pūrṇānanda, Śrītattvacintāmaṇi 10.26 (completed 1577), M00086 L3366-3369 | mahādeva | vahni | kalā | śūnya ("void") | Bhuvanmohan Sāṃkhyatīrtha's commentary (Calcutta 1936), L3374-3380 |
-| 9 | Lakṣmītantra 44.7, M00206 L11872 ("the tārikā seed") | sūrya ("sun") | anala | viṣṇu | vyomeśa | the 1959 Adyar editor's gloss, L11908 ("hrīṃ iti bījamantraḥ"); also Padoux 2011, p. 13 |
+| 8 | Pūrṇānanda, Śrītattvacintāmaṇi 10.26 (completed 1577), M00086 L3367-3370 | mahādeva | vahni | kalā | śūnya ("void") | Bhuvanmohan Sāṃkhyatīrtha's commentary (Calcutta 1936), L3374-3380 |
+| 9 | Lakṣmītantra 44.7, M00206 L11872 ("the tārikā seed") | sūrya ("sun") | anala | viṣṇu | vyomeśa | the 1959 Adyar editor's gloss, L11908 ("hrīṃ iti bījamantraḥ"), which names the result only; the letter values are ours, from the Lakṣmītantra's own list in ch. 25; also Padoux 2011, p. 13 |
 
 Spellings 2, 3, 4 and 9 come from one work (the Lakṣmītantra uses its own letter-name list, ch. 25); the other five
 works are independent of it. Spelling 5 differs from the rest in adding visarga.
@@ -37,7 +37,7 @@ works are independent of it. Spelling 5 differs from the rest in adding visarga.
 |---|---|---|---|---|---|
 | Tripuṭā-stotra as cited in the Tantrasāra | baka ("crane") | vahni | trimūrti | śaśāṅka ("moon") | A. Avalon (Woodroffe), introduction to Tantrik Texts I (1913), p. vi |
 | Tantrābhidhāna, *Bījābhidhāna*, M00366 L7260 | śa + agni | (agni) | śānti | bindu-nāda | the lexicon itself (next line: śrī, lakṣmī, viṣṇuvanitā ...) |
-| ṭīkā on the Jayadrathayāmala 290-syllable mālāmantra (Muktabodha M00204, undated), L1629-1630 | "varuṇa is va; its end is śa" | vahni | vāmanetra ("left eye") | bindu | the ṭīkā itself |
+| ṭīkā on the Jayadrathayāmala 290-syllable mālāmantra (Muktabodha M00204, undated; identified at L1607-1608 and in its colophon, L1660), L1629-1630 | "varuṇa is va; its end is śa" | vahni | vāmanetra ("left eye") | bindu | the ṭīkā itself |
 
 (The Tantrābhidhāna's *Mantrārthābhidhāna*, L7391-7396, gives the MEANING of each letter of śrīṃ, not a code: "śa
 means Mahālakṣmī, ra wealth, ī contentment; nāda is supreme, bindu removes sorrow".)
