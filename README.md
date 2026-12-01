@@ -50,6 +50,7 @@ Entry numbers are kept: a withdrawn entry returns under its own number.
 
 - [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions): Sanskrit texts transcribed letter by letter from public-domain prints, free under CC BY 4.0. The texts the findings rest on.
 - [Granthālaya](https://github.com/CorySvensson/indic-granthalaya): a library of Indic texts in the public domain, with every item's rights and edition checked.
+- [Sanskrit Mantra Code Engine](https://github.com/CorySvensson/sanskrit-mantra-code-engine): a Python library of the letter codes of Sanskrit mantra literature, each table with its source, tested against the texts' own stated answers. DOI [10.5281/zenodo.24704292](https://doi.org/10.5281/zenodo.24704292).
 
 ## How to help
 
