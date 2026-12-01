@@ -60,7 +60,7 @@ Line numbers ("L") are those of the e-text named, counted from its first line; v
 - Śāradātilaka of Lakṣmaṇadeśika with the Padārthādarśa of Rāghavabhaṭṭa, ed. Arthur Avalon (John Woodroffe), Tantrik Texts (the e-text header gives no year). Muktabodha Indological Research Institute e-text M00077 (from S. Malaviya's typesetting).
 - Nityāṣoḍaśikārṇava with Bhāskararāya's Setubandha, ed. K. V. Abhyaṅkara, Ānandāśrama Sanskrit Series 56, 1946. Muktabodha Indological Research Institute e-text M00052.
 - Tripurāsārasamuccaya of Nāgabhaṭṭa with the commentary of Govindācārya; Calcutta: Jīvānanda Vidyāsāgara Bhaṭṭācārya, 19th century (scan: archive.org in.ernet.dli.2015.345058). Muktabodha Indological Research Institute e-text M00669.
-- Kuladīpikā (uttaraṣaṭka) and related texts, a manuscript compilation: IFP/EFEO transcript T01046, Pondicherry. Muktabodha Indological Research Institute e-text M0230.
+- Kuladīpikā (uttaraṣaṭka) with the Ṣaḍvidyāprakāśikā, attributed in the e-text header to Tryambakabhaṭṭāraka; a manuscript compilation that also contains the Saṃpradāyadīpikā: IFP/EFEO transcript T01046, Pondicherry. Muktabodha Indological Research Institute e-text M0230.
 - Tantrāloka of Abhinavagupta with the commentary (viveka) of Jayaratha, Kashmir Series of Texts and Studies. Muktabodha Indological Research Institute e-text M00093 (chapters 15-38, from S. Malaviya's typesetting of the KSTS volumes).
 - Dviśatikālottara with the commentary of Aghoraśiva: IFP/EFEO transcript 176, Pondicherry. Muktabodha Indological Research Institute e-text M00200.
 - Śabdārthacintāmaṇi: manuscript 1480k, Raghunath Temple library, Jammu. Muktabodha Indological Research Institute e-text M00645.

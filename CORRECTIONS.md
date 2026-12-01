@@ -1,8 +1,9 @@
 # Corrections
 
-## 2026-11-30 (evening): second independent review of R002, R004 and R007
+## 2026-11-30 (evening) and 2026-12-01: second and third independent reviews of R002, R004 and R007
 
-A second reviewer, again without access to our notes, re-opened about 45 line references and quotations. Changed:
+A second reviewer, again without access to our notes, re-opened about 45 line references and quotations, and a third
+checked the corrections. Changed:
 R002, two line references off by one (row 4: L7711-7713; row 8: L3367-3370), the coded verse of row 5 identified
 (Tantrāloka 30.31ab), verse lines added for rows 3, 4 and 6, and a note that the 1959 gloss in row 9 names the result only; R004, the Ojarāja sentence translated more exactly (pāṭhavyatyaya: transposed reading), the
 e-text's "bījayo" shown as printed, the list called a selection (Rāghavabhaṭṭa uses the phrase "sāmpradāyikaḥ pakṣaḥ"
@@ -12,8 +13,8 @@ editions and transcripts behind the e-texts cited.
 
 ## 2026-11-30: R002, R004 and R007 republished in corrected form
 
-Each corrected entry was checked again in full by a reviewer without access to our notes (every line reference,
-quotation and translation), and every finding was checked against the source before the text was changed. What
+Each corrected entry was checked again by a reviewer without access to our notes (line references, quotations and
+translations), and every finding was checked against the source before the text was changed. What
 changed is listed below under the withdrawal note for each entry; the corrected entries also attribute every decode
 to the person who wrote it, give dates from Sanderson's surveys and other standard references cited in each entry, and narrow claims to what was read. R001 remains
 withdrawn.
